@@ -1,6 +1,6 @@
 {
   "source": "wikipedia_pageviews",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "days": 30,
   "articles": [
     {
@@ -53,19 +53,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-04",
-      "views": {
-        "chatgpt": 184196,
-        "gemini": 15507,
-        "claude": 14726,
-        "copilot": 460,
-        "midjourney": 730,
-        "mistral": 2225,
-        "llama": 620,
-        "perplexity": 2697
-      }
-    },
     {
       "date": "2026-11-05",
       "views": {
@@ -442,6 +429,19 @@
         "llama": 663,
         "perplexity": 2502
       }
+    },
+    {
+      "date": "2026-12-04",
+      "views": {
+        "chatgpt": 64658,
+        "gemini": 3594,
+        "claude": 11117,
+        "copilot": 419,
+        "midjourney": 617,
+        "mistral": 2967,
+        "llama": 650,
+        "perplexity": 2260
+      }
     }
   ],
   "by_country": [
@@ -449,575 +449,560 @@
       "cc": "DE",
       "name": "Germany",
       "views": {
-        "chatgpt": 219336,
-        "gemini": 6657,
-        "claude": 31933,
-        "mistral": 11894
+        "chatgpt": 212203,
+        "gemini": 6448,
+        "claude": 31727,
+        "mistral": 11975
       },
-      "total": 269820,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "IN",
-      "name": "India",
-      "views": {
-        "chatgpt": 192086,
-        "gemini": 9480,
-        "claude": 25279,
-        "perplexity": 9521
-      },
-      "total": 236366,
+      "total": 262353,
       "leading": "chatgpt"
     },
     {
       "cc": "US",
       "name": "United States",
       "views": {
-        "chatgpt": 136651,
-        "gemini": 13576,
-        "claude": 53277,
-        "copilot": 867,
-        "midjourney": 3669,
-        "mistral": 7970,
-        "llama": 4422,
-        "perplexity": 15603
+        "chatgpt": 136597,
+        "gemini": 13651,
+        "claude": 53782,
+        "copilot": 981,
+        "midjourney": 3702,
+        "mistral": 8058,
+        "llama": 4400,
+        "perplexity": 15578
       },
-      "total": 236035,
+      "total": 236749,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "IN",
+      "name": "India",
+      "views": {
+        "chatgpt": 184848,
+        "gemini": 9234,
+        "claude": 25147,
+        "perplexity": 9410
+      },
+      "total": 228639,
       "leading": "chatgpt"
     },
     {
       "cc": "FR",
       "name": "France",
       "views": {
-        "chatgpt": 140934,
-        "gemini": 1075,
-        "claude": 18135,
-        "mistral": 11993,
+        "chatgpt": 138432,
+        "gemini": 811,
+        "claude": 18028,
+        "mistral": 12298,
         "perplexity": 1159
       },
-      "total": 173296,
+      "total": 170728,
       "leading": "chatgpt"
     },
     {
       "cc": "MX",
       "name": "Mexico",
       "views": {
-        "chatgpt": 150420,
-        "gemini": 1325,
-        "claude": 1497
+        "chatgpt": 144290,
+        "gemini": 464,
+        "claude": 1202
       },
-      "total": 153242,
+      "total": 145956,
       "leading": "chatgpt"
     },
     {
       "cc": "BR",
       "name": "Brazil",
       "views": {
-        "chatgpt": 127222,
-        "gemini": 6537,
-        "claude": 5629
+        "chatgpt": 106352,
+        "gemini": 3924,
+        "claude": 5269
       },
-      "total": 139388,
+      "total": 115545,
       "leading": "chatgpt"
     },
     {
       "cc": "IT",
       "name": "Italy",
       "views": {
-        "chatgpt": 90927,
-        "gemini": 3068,
-        "claude": 10209
+        "chatgpt": 84774,
+        "gemini": 1678,
+        "claude": 10027
       },
-      "total": 104204,
+      "total": 96479,
       "leading": "chatgpt"
     },
     {
       "cc": "ES",
       "name": "Spain",
       "views": {
-        "chatgpt": 78284,
-        "gemini": 1013,
-        "claude": 5396
+        "chatgpt": 74804,
+        "gemini": 560,
+        "claude": 5119
       },
-      "total": 84693,
+      "total": 80483,
       "leading": "chatgpt"
     },
     {
       "cc": "ID",
       "name": "Indonesia",
       "views": {
-        "chatgpt": 61753,
-        "claude": 2747
+        "chatgpt": 59837,
+        "claude": 2632
       },
-      "total": 64500,
+      "total": 62469,
       "leading": "chatgpt"
     },
     {
       "cc": "JP",
       "name": "Japan",
       "views": {
-        "chatgpt": 40818,
+        "chatgpt": 40607,
         "gemini": 477,
-        "claude": 17764,
+        "claude": 17790,
         "midjourney": 173
       },
-      "total": 59232,
+      "total": 59047,
       "leading": "chatgpt"
     },
     {
       "cc": "PE",
       "name": "Peru",
       "views": {
-        "chatgpt": 55500,
-        "gemini": 807,
-        "claude": 358
+        "chatgpt": 50571,
+        "gemini": 403,
+        "claude": 152
       },
-      "total": 56665,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "CO",
-      "name": "Colombia",
-      "views": {
-        "chatgpt": 49934,
-        "gemini": 710,
-        "claude": 295
-      },
-      "total": 50939,
+      "total": 51126,
       "leading": "chatgpt"
     },
     {
       "cc": "GB",
       "name": "United Kingdom",
       "views": {
-        "chatgpt": 32730,
+        "chatgpt": 32038,
         "gemini": 1558,
-        "claude": 13173,
-        "mistral": 1745,
-        "perplexity": 882
+        "claude": 13125,
+        "mistral": 1866,
+        "perplexity": 792
       },
-      "total": 50088,
+      "total": 49379,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "CO",
+      "name": "Colombia",
+      "views": {
+        "chatgpt": 45573,
+        "gemini": 437,
+        "claude": 123
+      },
+      "total": 46133,
       "leading": "chatgpt"
     },
     {
       "cc": "CL",
       "name": "Chile",
       "views": {
-        "chatgpt": 40428,
-        "gemini": 207
+        "chatgpt": 39401,
+        "gemini": 99
       },
-      "total": 40635,
+      "total": 39500,
       "leading": "chatgpt"
     },
     {
       "cc": "AT",
       "name": "Austria",
       "views": {
-        "chatgpt": 35576,
-        "claude": 2658
+        "chatgpt": 34738,
+        "claude": 2547
       },
-      "total": 38234,
+      "total": 37285,
       "leading": "chatgpt"
     },
     {
       "cc": "CA",
       "name": "Canada",
       "views": {
-        "chatgpt": 23844,
+        "chatgpt": 22910,
         "gemini": 215,
-        "claude": 9129,
+        "claude": 9168,
         "mistral": 103,
         "perplexity": 1161
       },
-      "total": 34452,
+      "total": 33557,
       "leading": "chatgpt"
     },
     {
       "cc": "IL",
       "name": "Israel",
       "views": {
-        "chatgpt": 20903,
-        "gemini": 7262,
-        "claude": 3154
+        "chatgpt": 19560,
+        "gemini": 7082,
+        "claude": 3014
       },
-      "total": 31319,
+      "total": 29656,
       "leading": "chatgpt"
     },
     {
       "cc": "NL",
       "name": "Netherlands",
       "views": {
-        "chatgpt": 24170,
-        "claude": 4095
+        "chatgpt": 23602,
+        "claude": 4013
       },
-      "total": 28265,
+      "total": 27615,
       "leading": "chatgpt"
     },
     {
       "cc": "CH",
       "name": "Switzerland",
       "views": {
-        "chatgpt": 25721,
+        "chatgpt": 25193,
         "claude": 1293
       },
-      "total": 27014,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "PH",
-      "name": "Philippines",
-      "views": {
-        "chatgpt": 23720,
-        "gemini": 296,
-        "claude": 411
-      },
-      "total": 24427,
+      "total": 26486,
       "leading": "chatgpt"
     },
     {
       "cc": "PL",
       "name": "Poland",
       "views": {
-        "chatgpt": 20912,
+        "chatgpt": 19957,
         "gemini": 109,
-        "claude": 3288
+        "claude": 3411
       },
-      "total": 24309,
+      "total": 23477,
       "leading": "chatgpt"
     },
     {
       "cc": "BE",
       "name": "Belgium",
       "views": {
-        "chatgpt": 23295,
+        "chatgpt": 22991,
         "claude": 286
       },
-      "total": 23581,
+      "total": 23277,
       "leading": "chatgpt"
     },
     {
-      "cc": "PT",
-      "name": "Portugal",
+      "cc": "PH",
+      "name": "Philippines",
       "views": {
-        "chatgpt": 22430,
-        "gemini": 98,
-        "claude": 110
+        "chatgpt": 21120,
+        "gemini": 129,
+        "claude": 411
       },
-      "total": 22638,
+      "total": 21660,
       "leading": "chatgpt"
     },
     {
       "cc": "AR",
       "name": "Argentina",
       "views": {
-        "chatgpt": 21190,
-        "gemini": 275,
+        "chatgpt": 20422,
+        "gemini": 112,
         "claude": 437
       },
-      "total": 21902,
+      "total": 20971,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "PT",
+      "name": "Portugal",
+      "views": {
+        "chatgpt": 20218
+      },
+      "total": 20218,
       "leading": "chatgpt"
     },
     {
       "cc": "TW",
       "name": "Taiwan",
       "views": {
-        "chatgpt": 10432,
-        "gemini": 348,
-        "claude": 7772
+        "chatgpt": 9797,
+        "gemini": 171,
+        "claude": 7734
       },
-      "total": 18552,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "KZ",
-      "name": "Kazakhstan",
-      "views": {
-        "chatgpt": 15877
-      },
-      "total": 15877,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "EC",
-      "name": "Ecuador",
-      "views": {
-        "chatgpt": 15108,
-        "gemini": 316
-      },
-      "total": 15424,
+      "total": 17702,
       "leading": "chatgpt"
     },
     {
       "cc": "SG",
       "name": "Singapore",
       "views": {
-        "chatgpt": 8799,
+        "chatgpt": 8537,
         "gemini": 102,
-        "claude": 5547
+        "claude": 5673
       },
-      "total": 14448,
+      "total": 14312,
       "leading": "chatgpt"
     },
     {
-      "cc": "MA",
-      "name": "Morocco",
+      "cc": "EC",
+      "name": "Ecuador",
       "views": {
-        "chatgpt": 12216,
-        "claude": 98
+        "chatgpt": 13754,
+        "gemini": 145
       },
-      "total": 12314,
+      "total": 13899,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "KZ",
+      "name": "Kazakhstan",
+      "views": {
+        "chatgpt": 13566
+      },
+      "total": 13566,
       "leading": "chatgpt"
     },
     {
       "cc": "AU",
       "name": "Australia",
       "views": {
-        "chatgpt": 8783,
-        "claude": 3425
+        "chatgpt": 8273,
+        "claude": 3364
       },
-      "total": 12208,
+      "total": 11637,
       "leading": "chatgpt"
     },
     {
       "cc": "UA",
       "name": "Ukraine",
       "views": {
-        "chatgpt": 10680,
+        "chatgpt": 10510,
         "claude": 189
       },
-      "total": 10869,
+      "total": 10699,
       "leading": "chatgpt"
     },
     {
-      "cc": "DZ",
-      "name": "Algeria",
+      "cc": "MA",
+      "name": "Morocco",
       "views": {
-        "chatgpt": 10117,
-        "gemini": 399,
-        "claude": 184
+        "chatgpt": 10428
       },
-      "total": 10700,
+      "total": 10428,
       "leading": "chatgpt"
     },
     {
       "cc": "KR",
       "name": "South Korea",
       "views": {
-        "chatgpt": 8289,
-        "gemini": 364,
+        "chatgpt": 8078,
+        "gemini": 190,
         "claude": 1549
       },
-      "total": 10202,
+      "total": 9817,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "DZ",
+      "name": "Algeria",
+      "views": {
+        "chatgpt": 8359,
+        "gemini": 167
+      },
+      "total": 8526,
       "leading": "chatgpt"
     },
     {
       "cc": "MY",
       "name": "Malaysia",
       "views": {
-        "chatgpt": 8586,
-        "gemini": 91,
+        "chatgpt": 6711,
         "claude": 237
       },
-      "total": 8914,
+      "total": 6948,
       "leading": "chatgpt"
     },
     {
       "cc": "DO",
       "name": "Dominican Republic",
       "views": {
-        "chatgpt": 7219
+        "chatgpt": 6861
       },
-      "total": 7219,
+      "total": 6861,
       "leading": "chatgpt"
     },
     {
       "cc": "TN",
       "name": "Tunisia",
       "views": {
-        "chatgpt": 6335
+        "chatgpt": 5657
       },
-      "total": 6335,
+      "total": 5657,
       "leading": "chatgpt"
     },
     {
       "cc": "RO",
       "name": "Romania",
       "views": {
-        "chatgpt": 5104,
+        "chatgpt": 4777,
         "claude": 192
       },
-      "total": 5296,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "LK",
-      "name": "Sri Lanka",
-      "views": {
-        "chatgpt": 4914,
-        "gemini": 127
-      },
-      "total": 5041,
+      "total": 4969,
       "leading": "chatgpt"
     },
     {
       "cc": "HU",
       "name": "Hungary",
       "views": {
-        "chatgpt": 4925
+        "chatgpt": 4764
       },
-      "total": 4925,
+      "total": 4764,
       "leading": "chatgpt"
     },
     {
       "cc": "GT",
       "name": "Guatemala",
       "views": {
-        "chatgpt": 4892
+        "chatgpt": 4633
       },
-      "total": 4892,
+      "total": 4633,
       "leading": "chatgpt"
     },
     {
       "cc": "TH",
       "name": "Thailand",
       "views": {
-        "chatgpt": 4851
+        "chatgpt": 4516
       },
-      "total": 4851,
+      "total": 4516,
       "leading": "chatgpt"
     },
     {
       "cc": "CZ",
       "name": "Czechia",
       "views": {
-        "chatgpt": 4691
+        "chatgpt": 4406
       },
-      "total": 4691,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "BO",
-      "name": "Bolivia",
-      "views": {
-        "chatgpt": 4686
-      },
-      "total": 4686,
+      "total": 4406,
       "leading": "chatgpt"
     },
     {
       "cc": "SE",
       "name": "Sweden",
       "views": {
-        "chatgpt": 3704,
+        "chatgpt": 3579,
         "claude": 652
       },
-      "total": 4356,
+      "total": 4231,
       "leading": "chatgpt"
     },
     {
-      "cc": "AE",
-      "name": "United Arab Emirates",
+      "cc": "BO",
+      "name": "Bolivia",
       "views": {
-        "chatgpt": 4273
+        "chatgpt": 4200
       },
-      "total": 4273,
+      "total": 4200,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "LK",
+      "name": "Sri Lanka",
+      "views": {
+        "chatgpt": 4083
+      },
+      "total": 4083,
       "leading": "chatgpt"
     },
     {
       "cc": "ZA",
       "name": "South Africa",
       "views": {
-        "chatgpt": 3556
+        "chatgpt": 3305
       },
-      "total": 3556,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "TR",
-      "name": "Türkiye",
-      "views": {
-        "chatgpt": 3363
-      },
-      "total": 3363,
+      "total": 3305,
       "leading": "chatgpt"
     },
     {
       "cc": "MG",
       "name": "Madagascar",
       "views": {
-        "chatgpt": 3198
+        "chatgpt": 2977
       },
-      "total": 3198,
+      "total": 2977,
       "leading": "chatgpt"
     },
     {
       "cc": "CR",
       "name": "Costa Rica",
       "views": {
-        "chatgpt": 3175
+        "chatgpt": 2743
       },
-      "total": 3175,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "TZ",
-      "name": "Tanzania",
-      "views": {
-        "chatgpt": 2898
-      },
-      "total": 2898,
+      "total": 2743,
       "leading": "chatgpt"
     },
     {
       "cc": "FI",
       "name": "Finland",
       "views": {
-        "chatgpt": 2395,
+        "chatgpt": 2354,
         "claude": 309
       },
-      "total": 2704,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "KE",
-      "name": "Kenya",
-      "views": {
-        "chatgpt": 2460
-      },
-      "total": 2460,
+      "total": 2663,
       "leading": "chatgpt"
     },
     {
       "cc": "DK",
       "name": "Denmark",
       "views": {
-        "chatgpt": 2042,
+        "chatgpt": 2043,
         "claude": 106
       },
-      "total": 2148,
+      "total": 2149,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "TZ",
+      "name": "Tanzania",
+      "views": {
+        "chatgpt": 2096
+      },
+      "total": 2096,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "AE",
+      "name": "United Arab Emirates",
+      "views": {
+        "chatgpt": 1885
+      },
+      "total": 1885,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "KE",
+      "name": "Kenya",
+      "views": {
+        "chatgpt": 1709
+      },
+      "total": 1709,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "TR",
+      "name": "Türkiye",
+      "views": {
+        "chatgpt": 1620
+      },
+      "total": 1620,
       "leading": "chatgpt"
     },
     {
       "cc": "NP",
       "name": "Nepal",
       "views": {
-        "chatgpt": 1675
+        "chatgpt": 1433
       },
-      "total": 1675,
+      "total": 1433,
       "leading": "chatgpt"
     },
     {
       "cc": "NO",
       "name": "Norway",
-      "views": {
-        "chatgpt": 1477
-      },
-      "total": 1477,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "GR",
-      "name": "Greece",
       "views": {
         "chatgpt": 1359
       },
@@ -1025,67 +1010,39 @@
       "leading": "chatgpt"
     },
     {
-      "cc": "UG",
-      "name": "Uganda",
-      "views": {
-        "chatgpt": 1234
-      },
-      "total": 1234,
-      "leading": "chatgpt"
-    },
-    {
       "cc": "SK",
       "name": "Slovakia",
       "views": {
-        "chatgpt": 1046
+        "chatgpt": 891
       },
-      "total": 1046,
+      "total": 891,
       "leading": "chatgpt"
     },
     {
       "cc": "NG",
       "name": "Nigeria",
       "views": {
-        "chatgpt": 1042
+        "chatgpt": 839
       },
-      "total": 1042,
+      "total": 839,
       "leading": "chatgpt"
     },
     {
-      "cc": "AO",
-      "name": "Angola",
+      "cc": "UG",
+      "name": "Uganda",
       "views": {
-        "chatgpt": 932
+        "chatgpt": 788
       },
-      "total": 932,
+      "total": 788,
       "leading": "chatgpt"
     },
     {
-      "cc": "IE",
-      "name": "Ireland",
+      "cc": "GR",
+      "name": "Greece",
       "views": {
-        "chatgpt": 646,
-        "claude": 100
+        "chatgpt": 713
       },
-      "total": 746,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "KG",
-      "name": "Kyrgyzstan",
-      "views": {
-        "chatgpt": 743
-      },
-      "total": 743,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "CI",
-      "name": "Ivory Coast",
-      "views": {
-        "chatgpt": 733
-      },
-      "total": 733,
+      "total": 713,
       "leading": "chatgpt"
     },
     {
@@ -1098,84 +1055,67 @@
       "leading": "chatgpt"
     },
     {
+      "cc": "IE",
+      "name": "Ireland",
+      "views": {
+        "chatgpt": 506,
+        "claude": 100
+      },
+      "total": 606,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "AO",
+      "name": "Angola",
+      "views": {
+        "chatgpt": 602
+      },
+      "total": 602,
+      "leading": "chatgpt"
+    },
+    {
       "cc": "CD",
       "name": "DR Congo",
       "views": {
-        "chatgpt": 680
+        "chatgpt": 560
       },
-      "total": 680,
+      "total": 560,
       "leading": "chatgpt"
     },
     {
-      "cc": "OM",
-      "name": "Oman",
+      "cc": "KG",
+      "name": "Kyrgyzstan",
       "views": {
-        "chatgpt": 588
+        "chatgpt": 505
       },
-      "total": 588,
+      "total": 505,
       "leading": "chatgpt"
     },
     {
-      "cc": "BD",
-      "name": "Bangladesh",
+      "cc": "CI",
+      "name": "Ivory Coast",
       "views": {
-        "chatgpt": 570
+        "chatgpt": 436
       },
-      "total": 570,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "QA",
-      "name": "Qatar",
-      "views": {
-        "chatgpt": 564
-      },
-      "total": 564,
+      "total": 436,
       "leading": "chatgpt"
     },
     {
       "cc": "SV",
       "name": "El Salvador",
       "views": {
-        "chatgpt": 554
+        "chatgpt": 402
       },
-      "total": 554,
+      "total": 402,
       "leading": "chatgpt"
     },
     {
-      "cc": "MZ",
-      "name": "Mozambique",
+      "cc": "QA",
+      "name": "Qatar",
       "views": {
-        "chatgpt": 518
+        "chatgpt": 302
       },
-      "total": 518,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "RS",
-      "name": "Serbia",
-      "views": {
-        "chatgpt": 434
-      },
-      "total": 434,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "SN",
-      "name": "Senegal",
-      "views": {
-        "chatgpt": 367
-      },
-      "total": 367,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "PY",
-      "name": "Paraguay",
-      "views": {
-        "chatgpt": 358
-      },
-      "total": 358,
+      "total": 302,
       "leading": "chatgpt"
     },
     {
@@ -1188,57 +1128,39 @@
       "leading": "chatgpt"
     },
     {
-      "cc": "KW",
-      "name": "Kuwait",
+      "cc": "MZ",
+      "name": "Mozambique",
       "views": {
-        "chatgpt": 285
+        "chatgpt": 286
       },
-      "total": 285,
+      "total": 286,
       "leading": "chatgpt"
     },
     {
-      "cc": "LB",
-      "name": "Lebanon",
+      "cc": "SN",
+      "name": "Senegal",
       "views": {
-        "chatgpt": 255
+        "chatgpt": 246
       },
-      "total": 255,
+      "total": 246,
       "leading": "chatgpt"
     },
     {
-      "cc": "GH",
-      "name": "Ghana",
+      "cc": "OM",
+      "name": "Oman",
       "views": {
-        "chatgpt": 238
+        "chatgpt": 215
       },
-      "total": 238,
+      "total": 215,
       "leading": "chatgpt"
     },
     {
-      "cc": "JO",
-      "name": "Jordan",
+      "cc": "PY",
+      "name": "Paraguay",
       "views": {
-        "chatgpt": 225
+        "chatgpt": 202
       },
-      "total": 225,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "BF",
-      "name": "Burkina Faso",
-      "views": {
-        "chatgpt": 217
-      },
-      "total": 217,
-      "leading": "chatgpt"
-    },
-    {
-      "cc": "MN",
-      "name": "Mongolia",
-      "views": {
-        "chatgpt": 212
-      },
-      "total": 212,
+      "total": 202,
       "leading": "chatgpt"
     },
     {
@@ -1251,30 +1173,39 @@
       "leading": "chatgpt"
     },
     {
-      "cc": "NA",
-      "name": "Namibia",
+      "cc": "RS",
+      "name": "Serbia",
       "views": {
-        "chatgpt": 146
+        "chatgpt": 158
       },
-      "total": 146,
+      "total": 158,
       "leading": "chatgpt"
     },
     {
-      "cc": "BA",
-      "name": "Bosnia and Herzegovina",
+      "cc": "LB",
+      "name": "Lebanon",
       "views": {
-        "chatgpt": 117
+        "chatgpt": 128
       },
-      "total": 117,
+      "total": 128,
       "leading": "chatgpt"
     },
     {
-      "cc": "UY",
-      "name": "Uruguay",
+      "cc": "KW",
+      "name": "Kuwait",
       "views": {
-        "chatgpt": 112
+        "chatgpt": 116
       },
-      "total": 112,
+      "total": 116,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "JO",
+      "name": "Jordan",
+      "views": {
+        "chatgpt": 105
+      },
+      "total": 105,
       "leading": "chatgpt"
     },
     {
@@ -1296,6 +1227,24 @@
       "leading": "chatgpt"
     },
     {
+      "cc": "GH",
+      "name": "Ghana",
+      "views": {
+        "chatgpt": 92
+      },
+      "total": 92,
+      "leading": "chatgpt"
+    },
+    {
+      "cc": "MN",
+      "name": "Mongolia",
+      "views": {
+        "chatgpt": 91
+      },
+      "total": 91,
+      "leading": "chatgpt"
+    },
+    {
       "cc": "ZW",
       "name": "Zimbabwe",
       "views": {
@@ -1305,5 +1254,5 @@
       "leading": "chatgpt"
     }
   ],
-  "by_country_note": "Lower bound: Wikimedia's differentially private country dataset only publishes page/country/day cells above a privacy threshold, so small countries and low-traffic days are missing rather than zero. Sums cover 30 of 30 days (2026-11-04 to 2026-12-03); all language editions combined."
+  "by_country_note": "Lower bound: Wikimedia's differentially private country dataset only publishes page/country/day cells above a privacy threshold, so small countries and low-traffic days are missing rather than zero. Sums cover 30 of 30 days (2026-11-05 to 2026-12-04); all language editions combined."
 }
