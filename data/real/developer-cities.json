@@ -1,30 +1,30 @@
 {
   "source": "github_forks",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "repos": [
     {
       "full_name": "openai/openai-python",
       "assistant": "chatgpt",
       "vendor": "OpenAI",
-      "forks_total": 5258,
-      "forks_seen": 5186,
+      "forks_total": 5259,
+      "forks_seen": 5187,
       "with_location": 1853
     },
     {
       "full_name": "openai/openai-node",
       "assistant": "chatgpt",
       "vendor": "OpenAI",
-      "forks_total": 1643,
-      "forks_seen": 1597,
+      "forks_total": 1644,
+      "forks_seen": 1598,
       "with_location": 646
     },
     {
       "full_name": "anthropics/anthropic-sdk-python",
       "assistant": "claude",
       "vendor": "Anthropic",
-      "forks_total": 967,
-      "forks_seen": 957,
-      "with_location": 363
+      "forks_total": 969,
+      "forks_seen": 959,
+      "with_location": 365
     },
     {
       "full_name": "anthropics/anthropic-sdk-typescript",
@@ -38,17 +38,17 @@
       "full_name": "googleapis/python-genai",
       "assistant": "gemini",
       "vendor": "Google",
-      "forks_total": 1089,
-      "forks_seen": 1073,
-      "with_location": 372
+      "forks_total": 1090,
+      "forks_seen": 1074,
+      "with_location": 373
     },
     {
       "full_name": "google-gemini/gemini-cli",
       "assistant": "gemini",
       "vendor": "Google",
-      "forks_total": 15178,
+      "forks_total": 15187,
       "forks_seen": 6000,
-      "with_location": 2124
+      "with_location": 2121
     },
     {
       "full_name": "mistralai/client-python",
@@ -62,7 +62,7 @@
       "full_name": "meta-llama/llama",
       "assistant": "llama",
       "vendor": "Meta",
-      "forks_total": 9743,
+      "forks_total": 9742,
       "forks_seen": 6000,
       "with_location": 2077
     }
@@ -105,9 +105,9 @@
         "chatgpt": 58,
         "gemini": 50,
         "claude": 2,
-        "llama": 91
+        "llama": 92
       },
-      "total": 201
+      "total": 202
     },
     {
       "name": "Shanghai",
@@ -146,9 +146,9 @@
         "gemini": 28,
         "claude": 6,
         "mistral": 5,
-        "llama": 32
+        "llama": 33
       },
-      "total": 119
+      "total": 120
     },
     {
       "name": "New Delhi",
@@ -300,6 +300,19 @@
       "total": 54
     },
     {
+      "name": "Mumbai",
+      "cc": "IN",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "counts": {
+        "chatgpt": 14,
+        "gemini": 24,
+        "claude": 2,
+        "llama": 9
+      },
+      "total": 49
+    },
+    {
       "name": "São Paulo",
       "cc": "BR",
       "lat": -23.5505,
@@ -312,19 +325,6 @@
         "llama": 16
       },
       "total": 49
-    },
-    {
-      "name": "Mumbai",
-      "cc": "IN",
-      "lat": 19.076,
-      "lng": 72.8777,
-      "counts": {
-        "chatgpt": 14,
-        "gemini": 23,
-        "claude": 2,
-        "llama": 9
-      },
-      "total": 48
     },
     {
       "name": "Nairobi",
@@ -379,6 +379,19 @@
       "total": 39
     },
     {
+      "name": "Atlanta",
+      "cc": "US",
+      "lat": 33.749,
+      "lng": -84.388,
+      "counts": {
+        "chatgpt": 14,
+        "gemini": 5,
+        "claude": 8,
+        "llama": 9
+      },
+      "total": 36
+    },
+    {
       "name": "Dhaka",
       "cc": "BD",
       "lat": 23.8103,
@@ -390,19 +403,6 @@
         "llama": 19
       },
       "total": 36
-    },
-    {
-      "name": "Atlanta",
-      "cc": "US",
-      "lat": 33.749,
-      "lng": -84.388,
-      "counts": {
-        "chatgpt": 14,
-        "gemini": 5,
-        "claude": 7,
-        "llama": 9
-      },
-      "total": 35
     },
     {
       "name": "Montréal",
@@ -548,6 +548,19 @@
       "total": 26
     },
     {
+      "name": "Bangkok",
+      "cc": "TH",
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "counts": {
+        "chatgpt": 8,
+        "gemini": 9,
+        "claude": 2,
+        "llama": 5
+      },
+      "total": 24
+    },
+    {
       "name": "Vancouver",
       "cc": "CA",
       "lat": 49.2827,
@@ -558,19 +571,6 @@
         "llama": 9
       },
       "total": 24
-    },
-    {
-      "name": "Bangkok",
-      "cc": "TH",
-      "lat": 13.7563,
-      "lng": 100.5018,
-      "counts": {
-        "chatgpt": 8,
-        "gemini": 8,
-        "claude": 2,
-        "llama": 5
-      },
-      "total": 23
     },
     {
       "name": "Lagos",
@@ -719,6 +719,20 @@
       "total": 17
     },
     {
+      "name": "Barcelona",
+      "cc": "ES",
+      "lat": 41.3851,
+      "lng": 2.1734,
+      "counts": {
+        "chatgpt": 5,
+        "gemini": 3,
+        "claude": 2,
+        "mistral": 1,
+        "llama": 5
+      },
+      "total": 16
+    },
+    {
       "name": "Moscow",
       "cc": "RU",
       "lat": 55.7558,
@@ -743,20 +757,6 @@
         "llama": 2
       },
       "total": 16
-    },
-    {
-      "name": "Barcelona",
-      "cc": "ES",
-      "lat": 41.3851,
-      "lng": 2.1734,
-      "counts": {
-        "chatgpt": 5,
-        "gemini": 2,
-        "claude": 2,
-        "mistral": 1,
-        "llama": 5
-      },
-      "total": 15
     },
     {
       "name": "Dublin",
@@ -1784,16 +1784,6 @@
       "total": 1
     },
     {
-      "name": "Dakar",
-      "cc": "SN",
-      "lat": 14.7167,
-      "lng": -17.4677,
-      "counts": {
-        "gemini": 1
-      },
-      "total": 1
-    },
-    {
       "name": "Damascus",
       "cc": "SY",
       "lat": 33.5138,
@@ -2000,24 +1990,24 @@
       "name": "United States",
       "counts": {
         "chatgpt": 580,
-        "gemini": 463,
-        "claude": 195,
+        "gemini": 461,
+        "claude": 196,
         "mistral": 18,
         "llama": 437
       },
-      "total": 1693
+      "total": 1692
     },
     {
       "cc": "IN",
       "name": "India",
       "counts": {
         "chatgpt": 265,
-        "gemini": 525,
+        "gemini": 526,
         "claude": 59,
         "mistral": 13,
         "llama": 217
       },
-      "total": 1079
+      "total": 1080
     },
     {
       "cc": "CN",
@@ -2026,21 +2016,21 @@
         "chatgpt": 239,
         "gemini": 170,
         "claude": 30,
-        "llama": 332
+        "llama": 333
       },
-      "total": 771
+      "total": 772
     },
     {
       "cc": "CA",
       "name": "Canada",
       "counts": {
-        "chatgpt": 91,
+        "chatgpt": 92,
         "gemini": 64,
-        "claude": 17,
+        "claude": 18,
         "mistral": 3,
         "llama": 69
       },
-      "total": 244
+      "total": 246
     },
     {
       "cc": "GB",
@@ -2050,9 +2040,9 @@
         "gemini": 47,
         "claude": 17,
         "mistral": 7,
-        "llama": 67
+        "llama": 68
       },
-      "total": 218
+      "total": 219
     },
     {
       "cc": "BR",
@@ -2085,9 +2075,9 @@
         "chatgpt": 45,
         "gemini": 37,
         "claude": 11,
-        "llama": 70
+        "llama": 69
       },
-      "total": 163
+      "total": 162
     },
     {
       "cc": "JP",
@@ -2116,13 +2106,13 @@
       "cc": "AU",
       "name": "Australia",
       "counts": {
-        "chatgpt": 40,
+        "chatgpt": 39,
         "gemini": 31,
         "claude": 8,
         "mistral": 1,
         "llama": 31
       },
-      "total": 111
+      "total": 110
     },
     {
       "cc": "PK",
@@ -2163,12 +2153,12 @@
       "name": "Spain",
       "counts": {
         "chatgpt": 30,
-        "gemini": 16,
+        "gemini": 17,
         "claude": 5,
         "mistral": 1,
         "llama": 20
       },
-      "total": 72
+      "total": 73
     },
     {
       "cc": "SG",
@@ -3041,14 +3031,6 @@
       "total": 3
     },
     {
-      "cc": "SN",
-      "name": "Senegal",
-      "counts": {
-        "gemini": 3
-      },
-      "total": 3
-    },
-    {
       "cc": "AO",
       "name": "Angola",
       "counts": {
@@ -3168,6 +3150,14 @@
       "counts": {
         "chatgpt": 1,
         "llama": 1
+      },
+      "total": 2
+    },
+    {
+      "cc": "SN",
+      "name": "Senegal",
+      "counts": {
+        "gemini": 2
       },
       "total": 2
     },
@@ -3457,6 +3447,6 @@
   "geocoding": {
     "method": "Offline: normalised free-text profile locations matched against the 241 globe cities plus an alias table; otherwise country by name, ISO code, flag emoji, US state, province or well-known city; no fuzzy matching.",
     "matched_city_pct": 42.1,
-    "matched_country_pct": 87.5
+    "matched_country_pct": 87.6
   }
 }
