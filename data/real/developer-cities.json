@@ -1,68 +1,68 @@
 {
   "source": "github_forks",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "repos": [
     {
       "full_name": "openai/openai-python",
       "assistant": "chatgpt",
       "vendor": "OpenAI",
-      "forks_total": 5250,
-      "forks_seen": 5176,
-      "with_location": 1863
+      "forks_total": 5256,
+      "forks_seen": 5183,
+      "with_location": 1864
     },
     {
       "full_name": "openai/openai-node",
       "assistant": "chatgpt",
       "vendor": "OpenAI",
-      "forks_total": 1653,
-      "forks_seen": 1607,
-      "with_location": 649
+      "forks_total": 1656,
+      "forks_seen": 1610,
+      "with_location": 650
     },
     {
       "full_name": "anthropics/anthropic-sdk-python",
       "assistant": "claude",
       "vendor": "Anthropic",
-      "forks_total": 989,
-      "forks_seen": 979,
-      "with_location": 376
+      "forks_total": 993,
+      "forks_seen": 983,
+      "with_location": 378
     },
     {
       "full_name": "anthropics/anthropic-sdk-typescript",
       "assistant": "claude",
       "vendor": "Anthropic",
-      "forks_total": 472,
-      "forks_seen": 465,
-      "with_location": 221
+      "forks_total": 474,
+      "forks_seen": 467,
+      "with_location": 222
     },
     {
       "full_name": "googleapis/python-genai",
       "assistant": "gemini",
       "vendor": "Google",
-      "forks_total": 1107,
-      "forks_seen": 1091,
-      "with_location": 380
+      "forks_total": 1111,
+      "forks_seen": 1095,
+      "with_location": 381
     },
     {
       "full_name": "google-gemini/gemini-cli",
       "assistant": "gemini",
       "vendor": "Google",
-      "forks_total": 15278,
+      "forks_total": 15287,
       "forks_seen": 6000,
-      "with_location": 2131
+      "with_location": 2128
     },
     {
       "full_name": "mistralai/client-python",
       "assistant": "mistral",
       "vendor": "Mistral AI",
-      "forks_total": 211,
-      "forks_seen": 211,
-      "with_location": 94
+      "forks_total": 212,
+      "forks_seen": 212,
+      "with_location": 95
     },
     {
       "full_name": "meta-llama/llama",
       "assistant": "llama",
       "vendor": "Meta",
-      "forks_total": 9736,
+      "forks_total": 9733,
       "forks_seen": 6000,
       "with_location": 2084
     }
@@ -105,9 +105,9 @@
         "chatgpt": 57,
         "gemini": 48,
         "claude": 2,
-        "llama": 91
+        "llama": 92
       },
-      "total": 198
+      "total": 199
     },
     {
       "name": "Shanghai",
@@ -143,12 +143,12 @@
       "lng": -0.1278,
       "counts": {
         "chatgpt": 48,
-        "gemini": 29,
+        "gemini": 28,
         "claude": 6,
         "mistral": 4,
         "llama": 33
       },
-      "total": 120
+      "total": 119
     },
     {
       "name": "New Delhi",
@@ -157,12 +157,12 @@
       "lng": 77.209,
       "counts": {
         "chatgpt": 22,
-        "gemini": 53,
+        "gemini": 52,
         "claude": 7,
         "mistral": 1,
         "llama": 32
       },
-      "total": 115
+      "total": 114
     },
     {
       "name": "Seoul",
@@ -171,11 +171,11 @@
       "lng": 126.978,
       "counts": {
         "chatgpt": 28,
-        "gemini": 24,
+        "gemini": 23,
         "claude": 9,
         "llama": 39
       },
-      "total": 100
+      "total": 99
     },
     {
       "name": "Shenzhen",
@@ -307,11 +307,11 @@
       "lng": 72.8777,
       "counts": {
         "chatgpt": 14,
-        "gemini": 27,
+        "gemini": 28,
         "claude": 2,
         "llama": 9
       },
-      "total": 52
+      "total": 53
     },
     {
       "name": "São Paulo",
@@ -866,6 +866,18 @@
       "total": 12
     },
     {
+      "name": "Cairo",
+      "cc": "EG",
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "counts": {
+        "gemini": 6,
+        "claude": 1,
+        "llama": 4
+      },
+      "total": 11
+    },
+    {
       "name": "Las Vegas",
       "cc": "US",
       "lat": 36.1699,
@@ -899,17 +911,6 @@
         "chatgpt": 6,
         "gemini": 2,
         "llama": 2
-      },
-      "total": 10
-    },
-    {
-      "name": "Cairo",
-      "cc": "EG",
-      "lat": 30.0444,
-      "lng": 31.2357,
-      "counts": {
-        "gemini": 6,
-        "llama": 4
       },
       "total": 10
     },
@@ -2016,11 +2017,11 @@
       "counts": {
         "chatgpt": 576,
         "gemini": 459,
-        "claude": 198,
+        "claude": 200,
         "mistral": 17,
         "llama": 440
       },
-      "total": 1690
+      "total": 1692
     },
     {
       "cc": "IN",
@@ -2042,9 +2043,9 @@
         "gemini": 176,
         "claude": 30,
         "mistral": 1,
-        "llama": 333
+        "llama": 334
       },
-      "total": 780
+      "total": 781
     },
     {
       "cc": "CA",
@@ -2063,47 +2064,47 @@
       "name": "United Kingdom",
       "counts": {
         "chatgpt": 82,
-        "gemini": 49,
+        "gemini": 48,
         "claude": 17,
         "mistral": 6,
         "llama": 68
       },
-      "total": 222
+      "total": 221
     },
     {
       "cc": "DE",
       "name": "Germany",
       "counts": {
         "chatgpt": 61,
-        "gemini": 41,
+        "gemini": 42,
         "claude": 12,
         "mistral": 4,
         "llama": 48
       },
-      "total": 166
+      "total": 167
     },
     {
       "cc": "BR",
       "name": "Brazil",
       "counts": {
         "chatgpt": 50,
-        "gemini": 53,
+        "gemini": 54,
         "claude": 10,
         "mistral": 2,
         "llama": 48
       },
-      "total": 163
+      "total": 164
     },
     {
       "cc": "KR",
       "name": "South Korea",
       "counts": {
         "chatgpt": 44,
-        "gemini": 36,
+        "gemini": 35,
         "claude": 12,
         "llama": 70
       },
-      "total": 162
+      "total": 161
     },
     {
       "cc": "JP",
@@ -2123,8 +2124,8 @@
         "chatgpt": 38,
         "gemini": 33,
         "claude": 7,
-        "mistral": 14,
-        "llama": 28
+        "mistral": 15,
+        "llama": 27
       },
       "total": 120
     },
@@ -2144,12 +2145,12 @@
       "cc": "PK",
       "name": "Pakistan",
       "counts": {
-        "chatgpt": 33,
+        "chatgpt": 34,
         "gemini": 36,
         "claude": 11,
         "llama": 12
       },
-      "total": 92
+      "total": 93
     },
     {
       "cc": "TW",
@@ -2395,9 +2396,10 @@
       "counts": {
         "chatgpt": 2,
         "gemini": 19,
+        "claude": 1,
         "llama": 6
       },
-      "total": 27
+      "total": 28
     },
     {
       "cc": "IT",
@@ -2634,22 +2636,11 @@
       "cc": "SA",
       "name": "Saudi Arabia",
       "counts": {
-        "chatgpt": 5,
+        "chatgpt": 6,
         "gemini": 3,
         "llama": 4
       },
-      "total": 12
-    },
-    {
-      "cc": "AM",
-      "name": "Armenia",
-      "counts": {
-        "chatgpt": 4,
-        "gemini": 3,
-        "claude": 2,
-        "llama": 2
-      },
-      "total": 11
+      "total": 13
     },
     {
       "cc": "RO",
@@ -2660,6 +2651,17 @@
         "llama": 2
       },
       "total": 11
+    },
+    {
+      "cc": "AM",
+      "name": "Armenia",
+      "counts": {
+        "chatgpt": 4,
+        "gemini": 2,
+        "claude": 2,
+        "llama": 2
+      },
+      "total": 10
     },
     {
       "cc": "ET",
